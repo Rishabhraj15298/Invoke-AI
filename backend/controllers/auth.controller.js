@@ -7,8 +7,8 @@ import { app } from "../config/firebase.js";
 
 const cookieOptions = {
   httpOnly: true,
-  secure: true,
-  sameSite: "none",
+  secure: false,
+  sameSite: "strict",
   maxAge: 7 * 24 * 60 * 60 * 1000,
 };
 
